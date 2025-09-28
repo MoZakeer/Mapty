@@ -1,0 +1,5 @@
+1-geolocation API
+2-using leaflet to using map
+2-focus
+3-JSON.stringify
+4-JSON.parse
